@@ -1,0 +1,133 @@
+/* ===== GENERAL ===== */
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #0d0d0d;
+    color: #f8f1e4;
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+}
+
+.contact-section{
+    margin-top: 50px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #0d0d0d !important;
+}
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #f0c050 !important;
+}
+.navbar .nav-link {
+    color: #f8f1e4 !important;
+    margin-right: 1rem;
+}
+.navbar .nav-link:hover {
+    color: #f0c050 !important;
+}
+
+/* ===== BUTTON ===== */
+.btn-gold {
+    background-color: #f0c050;
+    color: #0d0d0d;
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+}
+.btn-gold:hover {
+    background-color: #d4aa30;
+    color: #0d0d0d;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: #0d0d0d;
+    border-top: 1px solid #f0c050;
+    padding: 4rem 0 2rem 0;
+    color: #f8f1e4;
+    font-size: 0.9rem;
+}
+
+.footer h5 {
+    color: #f0c050;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.footer p {
+    margin: 0.3rem 0;
+    line-height: 1.5;
+}
+
+.footer a {
+    color: #f8f1e4;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #f0c050;
+}
+
+.footer hr {
+    border-top: 1px solid #f0c050;
+    margin: 2rem 0;
+}
+
+.footer .bi {
+    vertical-align: middle;
+}
+
+.footer .social-icons a {
+    display: inline-block;
+    margin-right: 0.5rem;
+    font-size: 1.5rem;
+    transition: 0.3s;
+}
+
+.footer .social-icons a:hover {
+    color: #f0c050;
+}
+
+/* ===== GENERAL ===== */
+/* body {
+    font-family: 'Lato', sans-serif;
+    background-color: #0d0d0d;
+    color: #f8f1e4;
+    margin: 0;
+    padding: 0;
+} */
+
+/* contact---- */
+.contact-card {
+  background-color: #1a1a1a;
+  border-radius: 15px;
+  color: #f8f1e4;
+}
+
+.contact-card h5 {
+  color: #f0c050;
+  margin-bottom: 8px;
+}
+
+.contact-card p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+#formAlert {
+  color: #f0c050;
+  font-weight: 600;
+}

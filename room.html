@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Hotel</title>
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="images/favicon1.png" type="image/x-icon">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Owl Carousel -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="room.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#">Royal Hotel</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="./homepage1.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="#amenities">Amenities</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#booking">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== ROOMS SECTION ===== -->
+<section class="rooms-section py-5" id="rooms">
+  <div class="container">
+    <h2 class="text-center mb-5">Our Rooms</h2>
+    <div class="owl-carousel owl-theme">
+
+      <!-- Room 1: Superior Room -->
+      <div class="item card room-card">
+        <img src="images/room1.jpg" alt="Superior Room" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Superior Room</h5>
+          <p class="card-text">Elegant interiors with modern comforts and cozy ambiance.</p>
+          <ul class="room-features">
+            <li><i class="bi bi-check-circle-fill"></i> King-sized bed</li>
+            <li><i class="bi bi-check-circle-fill"></i> Free Wi-Fi & TV</li>
+            <li><i class="bi bi-check-circle-fill"></i> Private bathroom with premium toiletries</li>
+            <li><i class="bi bi-check-circle-fill"></i> City or garden view</li>
+          </ul>
+          <p class="room-highlight">Perfect for solo travelers or couples seeking a cozy retreat.</p>
+          <a href="booking.html" class="btn btn-gold">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Room 2: Deluxe Room -->
+      <div class="item card room-card">
+        <img src="images/room2.jpg" alt="Deluxe Room" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Deluxe Room</h5>
+          <p class="card-text">Spacious room with a relaxing view and premium facilities.</p>
+          <ul class="room-features">
+            <li><i class="bi bi-check-circle-fill"></i> Spacious living area</li>
+            <li><i class="bi bi-check-circle-fill"></i> Balcony with scenic view</li>
+            <li><i class="bi bi-check-circle-fill"></i> Mini-bar & coffee/tea maker</li>
+            <li><i class="bi bi-check-circle-fill"></i> Smart TV & ensuite bathroom</li>
+          </ul>
+          <p class="room-highlight">Ideal for travelers wanting space, luxury, and a stunning view.</p>
+          <a href="booking.html" class="btn btn-gold">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Room 3: Family Suite -->
+      <div class="item card room-card">
+        <img src="images/room3.jpg" alt="Family Suite" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Family Suite</h5>
+          <p class="card-text">Perfect for families, with two bedrooms and luxurious amenities.</p>
+          <ul class="room-features">
+            <li><i class="bi bi-check-circle-fill"></i> Two bedrooms & living space</li>
+            <li><i class="bi bi-check-circle-fill"></i> Sofa bed for extra guests</li>
+            <li><i class="bi bi-check-circle-fill"></i> Full kitchenette & dining area</li>
+            <li><i class="bi bi-check-circle-fill"></i> Child-friendly amenities</li>
+          </ul>
+          <p class="room-highlight">Designed for families, offering comfort, privacy, and fun for all ages.</p>
+          <a href="booking.html" class="btn btn-gold">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Room 4: Presidential Suite -->
+      <div class="item card room-card">
+        <img src="images/room4.jpg" alt="Presidential Suite" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Presidential Suite</h5>
+          <p class="card-text">Ultimate luxury with panoramic city views and VIP services.</p>
+          <ul class="room-features">
+            <li><i class="bi bi-check-circle-fill"></i> Separate living & dining areas</li>
+            <li><i class="bi bi-check-circle-fill"></i> Jacuzzi & private sauna</li>
+            <li><i class="bi bi-check-circle-fill"></i> Butler & concierge service</li>
+            <li><i class="bi bi-check-circle-fill"></i> Panoramic city or ocean view</li>
+          </ul>
+          <p class="room-highlight">Ultimate indulgence for guests seeking VIP treatment and unmatched luxury.</p>
+          <a href="booking.html" class="btn btn-gold">Book Now</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- FOOTER -->
+<footer class="footer bg-dark text-light py-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      
+      <!-- About -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning">Royal Hotel</h5>
+        <p>Experience luxury and comfort in the heart of the city. Enjoy world-class amenities, elegant rooms, and impeccable service.</p>
+      </div>
+      
+      <!-- Contact Info -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning">Contact Us</h5>
+        <p><i class="bi bi-envelope-fill"></i> info@royalhotel.com</p>
+        <p><i class="bi bi-telephone-fill"></i> +91 9876543210</p>
+        <p><i class="bi bi-geo-alt-fill"></i> 123 Royal Street, Chennai, India</p>
+      </div>
+      
+      <!-- Social & Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning">Follow Us</h5>
+        <a href="#" class="text-light me-2"><i class="bi bi-facebook fs-4"></i></a>
+        <a href="#" class="text-light me-2"><i class="bi bi-twitter fs-4"></i></a>
+        <a href="#" class="text-light me-2"><i class="bi bi-instagram fs-4"></i></a>
+        <a href="#" class="text-light"><i class="bi bi-linkedin fs-4"></i></a>
+      </div>
+
+    </div>
+
+    <hr class="bg-warning">
+    <p class="text-center mt-3 mb-0">&copy; 2025 Royal Hotel. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="homepage1.js"></script>
+
+</body>
+</html>
